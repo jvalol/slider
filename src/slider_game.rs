@@ -325,7 +325,7 @@ impl Game for SliderGame {
         let at = self.ship.position();
         let ahead = tunnel::heading(self.ship.along);
         camera.position = at - ahead * 1.2;
-        camera.target = at + ahead * 30.0;
+        camera.look_along(ahead);
     }
 
     fn process_keyboard(&mut self, input: KeyboardInput) {
