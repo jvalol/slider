@@ -383,7 +383,7 @@ mod tests {
             let mut game = SliderGame::new(true);
             let mut geometry = Geometry::new();
             let mut text = TextRenderer::new();
-            let sound = SoundSystem::new();
+            let sound = SoundSystem::silent();
             let mut scene = Scene::new();
             let mut camera = Camera::new();
 
